@@ -1,24 +1,24 @@
 Category,Instrument,Timestamp,Price,1D abs,1D %,1W abs,1W %,1M abs,1M %,52W abs,52W %,YTD abs,YTD %,Error
-Currencies,EUR/USD,2026-12-31,1.0582,-0.0047,-0.44,-0.0093,-0.87,-0.0301,-2.77,-0.1165,-9.92,-0.1165,-9.92,
-Currencies,EUR/CNY,2026-12-31,7.0274,-0.1294,-1.81,-0.1294,-1.81,-0.2255,-3.11,-1.1917,-14.5,-1.1917,-14.5,
-Currencies,EUR/CHF,2026-12-31,0.9206,-0.0017,-0.18,-0.003,-0.32,0.0049,0.54,-0.0094,-1.01,-0.0094,-1.01,
-Currencies,EUR/RON,2026-12-31,5.3477,0.0022,0.04,0.004,0.08,0.0107,0.2,0.2627,5.17,0.2627,5.17,
+Currencies,EUR/USD,2027-01-01,1.0552,-0.0045,-0.43,-0.0123,-1.15,-0.0307,-2.82,-0.1199,-10.2,-0.0045,-0.43,
+Currencies,EUR/CNY,2027-01-01,7.0257,-0.1311,-1.83,-0.1311,-1.83,-0.2094,-2.89,-1.1946,-14.53,-0.1311,-1.83,
+Currencies,EUR/CHF,2027-01-01,0.9214,0.0007,0.08,-0.0022,-0.24,0.0017,0.19,-0.0092,-0.99,0.0007,0.08,
+Currencies,EUR/RON,2026-12-31,5.3444,-0.0011,-0.02,0.0007,0.01,0.0074,0.14,0.2594,5.1,0.2594,5.1,
 Rates,3M Euribor,2026-12-29,2.952,-0.02,-0.67,0.013,0.44,0.161,5.77,0.936,46.43,0.926,45.71,
 Rates,EUR 2Y (DE Bund),2026-12-30,3.06,-0.03,-0.97,0.0,0.0,0.0,0.0,0.94,44.34,0.94,44.34,
 Rates,EUR 5Y (DE Bund),2026-12-30,3.1,-0.02,-0.64,0.03,0.98,0.0,0.0,0.66,27.05,0.66,27.05,
 Rates,EUR 10Y (DE Bund),2026-12-30,3.3,-0.02,-0.6,0.06,1.85,0.04,1.23,0.45,15.79,0.45,15.79,
 Rates,EUR 30Y (DE Bund),2026-12-30,3.78,-0.01,-0.26,0.07,1.89,0.12,3.28,0.31,8.93,0.31,8.93,
-Rates,UST 2Y,2026-12-30,4.83,-0.02,-0.41,-0.03,-0.62,0.09,1.9,1.36,39.19,1.36,39.19,
-Rates,UST 10Y,2026-12-30,5.06,-0.01,-0.2,0.03,0.6,0.13,2.64,0.88,21.05,0.88,21.05,
-Rates,UST 30Y,2026-12-30,5.47,0.01,0.18,0.05,0.92,0.16,3.01,0.63,13.02,0.63,13.02,
-Equities,S&P 500,2026-12-30,7331.4399,-61.96,-0.84,-47.0,-0.64,-13.29,-0.18,485.9399,7.1,485.9399,7.1,
-Equities,Nasdaq Composite,2026-12-30,24729.8203,-206.5098,-0.83,-299.1406,-1.2,250.6094,1.02,1487.8301,6.4,1487.8301,6.4,
-Equities,Euro Stoxx 50,2026-12-31,6311.3198,0.0,0.0,69.8198,1.12,173.96,2.83,515.0996,8.89,515.0996,8.89,
+Rates,UST 2Y,,,,,,,,,,,,,404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2027/all?type=daily_treasury_yield_curve&field_tdr_date_value=2027&page=&_format=csv
+Rates,UST 10Y,,,,,,,,,,,,,404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2027/all?type=daily_treasury_yield_curve&field_tdr_date_value=2027&page=&_format=csv
+Rates,UST 30Y,,,,,,,,,,,,,404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2027/all?type=daily_treasury_yield_curve&field_tdr_date_value=2027&page=&_format=csv
+Equities,S&P 500,2026-12-31,7265.6099,-65.8301,-0.9,-165.3203,-2.22,-138.5903,-1.87,420.1099,6.14,420.1099,6.14,
+Equities,Nasdaq Composite,2026-12-31,24493.1699,-236.6504,-0.96,-693.9805,-2.76,-306.8809,-1.24,1251.1797,5.38,1251.1797,5.38,
+Equities,Euro Stoxx 50,2026-12-31,6300.8101,-10.5098,-0.17,59.3101,0.95,163.4502,2.66,504.5898,8.71,504.5898,8.71,
 Equities,DAX,2026-12-30,26585.0605,91.4199,0.35,279.4414,1.06,1211.3809,4.77,2094.6504,8.55,2094.6504,8.55,
 Equities,ATX,2026-12-30,6441.3198,18.5098,0.29,100.3696,1.58,147.0996,2.34,1114.9897,20.93,1114.9897,20.93,
-Commodities,Brent Crude,2026-12-31,89.03,2.0,2.3,-1.77,-1.95,-5.76,-6.08,28.18,46.31,28.18,46.31,
-Commodities,WTI Crude,2026-12-31,80.71,4.35,5.7,-0.22,-0.27,-5.7,-6.6,23.29,40.56,23.29,40.56,
-Commodities,Dutch TTF Nat Gas,2026-12-31,65.99,2.083,3.26,2.15,3.37,-17.747,-21.19,37.829,134.33,37.829,134.33,
+Commodities,Brent Crude,2026-12-31,90.33,3.3,3.79,-0.47,-0.52,-4.46,-4.71,29.48,48.45,29.48,48.45,
+Commodities,WTI Crude,2026-12-31,80.87,4.51,5.91,-0.06,-0.07,-5.54,-6.41,23.45,40.84,23.45,40.84,
+Commodities,Dutch TTF Nat Gas,2026-12-31,66.649,2.742,4.29,2.809,4.4,-17.088,-20.41,38.488,136.67,38.488,136.67,
 Commodities,"AT Power (day-ahead, EUR/MWh)",,,,,,,,,,,,,"HTTPSConnectionPool(host='api.energy-charts.info', port=443): Read timed out. (read timeout=30)"
 Commodities,"DE Power (day-ahead, EUR/MWh)",,,,,,,,,,,,,"HTTPSConnectionPool(host='api.energy-charts.info', port=443): Read timed out. (read timeout=30)"
-Commodities,Gold,2026-12-31,3564.0,30.3999,0.86,-82.7,-2.27,-63.7,-1.76,-777.1001,-17.9,-777.1001,-17.9,
+Commodities,Gold,2026-12-31,3596.7,63.0999,1.79,-50.0,-1.37,-31.0,-0.85,-744.4001,-17.15,-744.4001,-17.15,
